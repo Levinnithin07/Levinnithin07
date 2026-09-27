@@ -8,7 +8,7 @@
   
 ### 🎯 Computer Science Student | Backend Developer in Progress | AI & IoT Enthusiast
 
-Currently in my 2nd year of Computer Science Engineering, passionate about building scalable systems and exploring emerging technologies. Open to collaborations and learning opportunities in backend development, AI/ML, and IoT innovation.
+Currently in my 3rd year of Computer Science Engineering, passionate about building scalable systems and exploring emerging technologies. Open to collaborations and learning opportunities in backend development, AI/ML, and IoT innovation.
 
 [GitHub](https://github.com/Levinnithin07) • [LinkedIn](https://www.linkedin.com/in/levinjohith/) • [Email](mailto:levinmagesh@gmail.com)
 
